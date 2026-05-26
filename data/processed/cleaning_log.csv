@@ -1,0 +1,16 @@
+source_file,material_name,rows_before,rows_after,exact_duplicates_removed,missing_time_before,missing_force_before,missing_pressure_before,missing_signal_before,missing_temperature_before,rows_dropped_due_to_missing_essential_values,force_interpolated_count,signal_interpolated_count,temperature_filled_count,signal_outlier_count,negative_force_count,negative_pressure_count,baseline_value,final_missing_essential_values
+Ecoflex_Graphene_trial_01.csv,Ecoflex-Graphene,5810,5808,2,0,2,2,3,1,0,2,3,1,1,0,0,0.222494,0
+Ecoflex_Graphene_trial_02.csv,Ecoflex-Graphene,6017,6014,3,0,4,4,4,2,0,4,4,2,0,0,0,0.212841,0
+Ecoflex_Graphene_trial_03.csv,Ecoflex-Graphene,6123,6121,2,0,5,5,4,2,0,5,4,2,0,0,0,0.206648,0
+Hydrogel_Ionic_trial_01.csv,Hydrogel-Ionic,5944,5941,3,0,5,5,5,3,0,5,5,3,3,0,0,0.4096105,0
+Hydrogel_Ionic_trial_02.csv,Hydrogel-Ionic,6072,6069,3,0,2,2,5,3,0,2,5,3,3,0,0,0.39216,0
+Hydrogel_Ionic_trial_03.txt,Hydrogel-Ionic,6127,6124,3,0,2,2,4,2,0,2,4,2,1,0,0,0.417461,0
+MXene_PDMS_trial_01.csv,MXene-PDMS,5989,5987,2,0,5,5,3,2,0,5,3,2,2,0,0,0.231862,0
+MXene_PDMS_trial_02.csv,MXene-PDMS,5920,5915,5,0,2,2,5,1,0,2,5,1,1,0,0,0.231632,0
+MXene_PDMS_trial_03.txt,MXene-PDMS,6011,6007,4,0,5,5,4,3,0,5,4,3,3,0,0,0.24053750000000002,0
+PDMS_CNT_trial_01.csv,PDMS-CNT,6180,6177,3,0,5,5,5,1,0,5,5,1,1,0,0,0.17596,0
+PDMS_CNT_trial_02.txt,PDMS-CNT,5951,5946,5,0,5,5,5,1,0,5,5,1,7,0,0,0.195057,0
+PDMS_CNT_trial_03.csv,PDMS-CNT,5958,5954,4,0,3,3,3,1,0,3,3,1,4,0,0,0.185201,0
+Porous_Elastomer_trial_01.csv,Porous-Elastomer,6184,6182,2,0,5,5,7,3,0,5,7,3,1,0,0,0.164015,0
+Porous_Elastomer_trial_02.csv,Porous-Elastomer,5963,5961,2,0,4,4,6,2,0,4,6,2,1,0,0,0.1655615,0
+Porous_Elastomer_trial_03.csv,Porous-Elastomer,6185,6181,4,0,3,3,5,1,0,3,5,1,3,0,0,0.155631,0

@@ -1,0 +1,166 @@
+source_file,material_name,metric_name,status,message
+Ecoflex_Graphene_trial_01.csv,Ecoflex-Graphene,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+Ecoflex_Graphene_trial_01.csv,Ecoflex-Graphene,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+Ecoflex_Graphene_trial_01.csv,Ecoflex-Graphene,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+Ecoflex_Graphene_trial_01.csv,Ecoflex-Graphene,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+Ecoflex_Graphene_trial_01.csv,Ecoflex-Graphene,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+Ecoflex_Graphene_trial_01.csv,Ecoflex-Graphene,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+Ecoflex_Graphene_trial_01.csv,Ecoflex-Graphene,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+Ecoflex_Graphene_trial_01.csv,Ecoflex-Graphene,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+Ecoflex_Graphene_trial_01.csv,Ecoflex-Graphene,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+Ecoflex_Graphene_trial_01.csv,Ecoflex-Graphene,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+Ecoflex_Graphene_trial_01.csv,Ecoflex-Graphene,snr,ok,Calculated as signal range divided by rest-region noise level.
+Ecoflex_Graphene_trial_02.csv,Ecoflex-Graphene,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+Ecoflex_Graphene_trial_02.csv,Ecoflex-Graphene,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+Ecoflex_Graphene_trial_02.csv,Ecoflex-Graphene,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+Ecoflex_Graphene_trial_02.csv,Ecoflex-Graphene,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+Ecoflex_Graphene_trial_02.csv,Ecoflex-Graphene,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+Ecoflex_Graphene_trial_02.csv,Ecoflex-Graphene,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+Ecoflex_Graphene_trial_02.csv,Ecoflex-Graphene,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+Ecoflex_Graphene_trial_02.csv,Ecoflex-Graphene,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+Ecoflex_Graphene_trial_02.csv,Ecoflex-Graphene,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+Ecoflex_Graphene_trial_02.csv,Ecoflex-Graphene,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+Ecoflex_Graphene_trial_02.csv,Ecoflex-Graphene,snr,ok,Calculated as signal range divided by rest-region noise level.
+Ecoflex_Graphene_trial_03.csv,Ecoflex-Graphene,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+Ecoflex_Graphene_trial_03.csv,Ecoflex-Graphene,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+Ecoflex_Graphene_trial_03.csv,Ecoflex-Graphene,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+Ecoflex_Graphene_trial_03.csv,Ecoflex-Graphene,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+Ecoflex_Graphene_trial_03.csv,Ecoflex-Graphene,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+Ecoflex_Graphene_trial_03.csv,Ecoflex-Graphene,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+Ecoflex_Graphene_trial_03.csv,Ecoflex-Graphene,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+Ecoflex_Graphene_trial_03.csv,Ecoflex-Graphene,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+Ecoflex_Graphene_trial_03.csv,Ecoflex-Graphene,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+Ecoflex_Graphene_trial_03.csv,Ecoflex-Graphene,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+Ecoflex_Graphene_trial_03.csv,Ecoflex-Graphene,snr,ok,Calculated as signal range divided by rest-region noise level.
+Hydrogel_Ionic_trial_01.csv,Hydrogel-Ionic,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+Hydrogel_Ionic_trial_01.csv,Hydrogel-Ionic,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+Hydrogel_Ionic_trial_01.csv,Hydrogel-Ionic,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+Hydrogel_Ionic_trial_01.csv,Hydrogel-Ionic,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+Hydrogel_Ionic_trial_01.csv,Hydrogel-Ionic,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+Hydrogel_Ionic_trial_01.csv,Hydrogel-Ionic,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+Hydrogel_Ionic_trial_01.csv,Hydrogel-Ionic,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+Hydrogel_Ionic_trial_01.csv,Hydrogel-Ionic,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+Hydrogel_Ionic_trial_01.csv,Hydrogel-Ionic,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+Hydrogel_Ionic_trial_01.csv,Hydrogel-Ionic,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+Hydrogel_Ionic_trial_01.csv,Hydrogel-Ionic,snr,ok,Calculated as signal range divided by rest-region noise level.
+Hydrogel_Ionic_trial_02.csv,Hydrogel-Ionic,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+Hydrogel_Ionic_trial_02.csv,Hydrogel-Ionic,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+Hydrogel_Ionic_trial_02.csv,Hydrogel-Ionic,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+Hydrogel_Ionic_trial_02.csv,Hydrogel-Ionic,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+Hydrogel_Ionic_trial_02.csv,Hydrogel-Ionic,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+Hydrogel_Ionic_trial_02.csv,Hydrogel-Ionic,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+Hydrogel_Ionic_trial_02.csv,Hydrogel-Ionic,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+Hydrogel_Ionic_trial_02.csv,Hydrogel-Ionic,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+Hydrogel_Ionic_trial_02.csv,Hydrogel-Ionic,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+Hydrogel_Ionic_trial_02.csv,Hydrogel-Ionic,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+Hydrogel_Ionic_trial_02.csv,Hydrogel-Ionic,snr,ok,Calculated as signal range divided by rest-region noise level.
+Hydrogel_Ionic_trial_03.txt,Hydrogel-Ionic,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+Hydrogel_Ionic_trial_03.txt,Hydrogel-Ionic,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+Hydrogel_Ionic_trial_03.txt,Hydrogel-Ionic,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+Hydrogel_Ionic_trial_03.txt,Hydrogel-Ionic,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+Hydrogel_Ionic_trial_03.txt,Hydrogel-Ionic,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+Hydrogel_Ionic_trial_03.txt,Hydrogel-Ionic,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+Hydrogel_Ionic_trial_03.txt,Hydrogel-Ionic,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+Hydrogel_Ionic_trial_03.txt,Hydrogel-Ionic,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+Hydrogel_Ionic_trial_03.txt,Hydrogel-Ionic,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+Hydrogel_Ionic_trial_03.txt,Hydrogel-Ionic,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+Hydrogel_Ionic_trial_03.txt,Hydrogel-Ionic,snr,ok,Calculated as signal range divided by rest-region noise level.
+MXene_PDMS_trial_01.csv,MXene-PDMS,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+MXene_PDMS_trial_01.csv,MXene-PDMS,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+MXene_PDMS_trial_01.csv,MXene-PDMS,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+MXene_PDMS_trial_01.csv,MXene-PDMS,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+MXene_PDMS_trial_01.csv,MXene-PDMS,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+MXene_PDMS_trial_01.csv,MXene-PDMS,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+MXene_PDMS_trial_01.csv,MXene-PDMS,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+MXene_PDMS_trial_01.csv,MXene-PDMS,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+MXene_PDMS_trial_01.csv,MXene-PDMS,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+MXene_PDMS_trial_01.csv,MXene-PDMS,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+MXene_PDMS_trial_01.csv,MXene-PDMS,snr,ok,Calculated as signal range divided by rest-region noise level.
+MXene_PDMS_trial_02.csv,MXene-PDMS,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+MXene_PDMS_trial_02.csv,MXene-PDMS,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+MXene_PDMS_trial_02.csv,MXene-PDMS,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+MXene_PDMS_trial_02.csv,MXene-PDMS,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+MXene_PDMS_trial_02.csv,MXene-PDMS,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+MXene_PDMS_trial_02.csv,MXene-PDMS,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+MXene_PDMS_trial_02.csv,MXene-PDMS,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+MXene_PDMS_trial_02.csv,MXene-PDMS,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+MXene_PDMS_trial_02.csv,MXene-PDMS,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+MXene_PDMS_trial_02.csv,MXene-PDMS,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+MXene_PDMS_trial_02.csv,MXene-PDMS,snr,ok,Calculated as signal range divided by rest-region noise level.
+MXene_PDMS_trial_03.txt,MXene-PDMS,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+MXene_PDMS_trial_03.txt,MXene-PDMS,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+MXene_PDMS_trial_03.txt,MXene-PDMS,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+MXene_PDMS_trial_03.txt,MXene-PDMS,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+MXene_PDMS_trial_03.txt,MXene-PDMS,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+MXene_PDMS_trial_03.txt,MXene-PDMS,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+MXene_PDMS_trial_03.txt,MXene-PDMS,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+MXene_PDMS_trial_03.txt,MXene-PDMS,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+MXene_PDMS_trial_03.txt,MXene-PDMS,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+MXene_PDMS_trial_03.txt,MXene-PDMS,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+MXene_PDMS_trial_03.txt,MXene-PDMS,snr,ok,Calculated as signal range divided by rest-region noise level.
+PDMS_CNT_trial_01.csv,PDMS-CNT,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+PDMS_CNT_trial_01.csv,PDMS-CNT,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+PDMS_CNT_trial_01.csv,PDMS-CNT,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+PDMS_CNT_trial_01.csv,PDMS-CNT,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+PDMS_CNT_trial_01.csv,PDMS-CNT,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+PDMS_CNT_trial_01.csv,PDMS-CNT,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+PDMS_CNT_trial_01.csv,PDMS-CNT,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+PDMS_CNT_trial_01.csv,PDMS-CNT,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+PDMS_CNT_trial_01.csv,PDMS-CNT,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+PDMS_CNT_trial_01.csv,PDMS-CNT,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+PDMS_CNT_trial_01.csv,PDMS-CNT,snr,ok,Calculated as signal range divided by rest-region noise level.
+PDMS_CNT_trial_02.txt,PDMS-CNT,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+PDMS_CNT_trial_02.txt,PDMS-CNT,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+PDMS_CNT_trial_02.txt,PDMS-CNT,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+PDMS_CNT_trial_02.txt,PDMS-CNT,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+PDMS_CNT_trial_02.txt,PDMS-CNT,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+PDMS_CNT_trial_02.txt,PDMS-CNT,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+PDMS_CNT_trial_02.txt,PDMS-CNT,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+PDMS_CNT_trial_02.txt,PDMS-CNT,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+PDMS_CNT_trial_02.txt,PDMS-CNT,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+PDMS_CNT_trial_02.txt,PDMS-CNT,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+PDMS_CNT_trial_02.txt,PDMS-CNT,snr,ok,Calculated as signal range divided by rest-region noise level.
+PDMS_CNT_trial_03.csv,PDMS-CNT,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+PDMS_CNT_trial_03.csv,PDMS-CNT,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+PDMS_CNT_trial_03.csv,PDMS-CNT,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+PDMS_CNT_trial_03.csv,PDMS-CNT,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+PDMS_CNT_trial_03.csv,PDMS-CNT,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+PDMS_CNT_trial_03.csv,PDMS-CNT,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+PDMS_CNT_trial_03.csv,PDMS-CNT,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+PDMS_CNT_trial_03.csv,PDMS-CNT,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+PDMS_CNT_trial_03.csv,PDMS-CNT,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+PDMS_CNT_trial_03.csv,PDMS-CNT,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+PDMS_CNT_trial_03.csv,PDMS-CNT,snr,ok,Calculated as signal range divided by rest-region noise level.
+Porous_Elastomer_trial_01.csv,Porous-Elastomer,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+Porous_Elastomer_trial_01.csv,Porous-Elastomer,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+Porous_Elastomer_trial_01.csv,Porous-Elastomer,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+Porous_Elastomer_trial_01.csv,Porous-Elastomer,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+Porous_Elastomer_trial_01.csv,Porous-Elastomer,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+Porous_Elastomer_trial_01.csv,Porous-Elastomer,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+Porous_Elastomer_trial_01.csv,Porous-Elastomer,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+Porous_Elastomer_trial_01.csv,Porous-Elastomer,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+Porous_Elastomer_trial_01.csv,Porous-Elastomer,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+Porous_Elastomer_trial_01.csv,Porous-Elastomer,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+Porous_Elastomer_trial_01.csv,Porous-Elastomer,snr,ok,Calculated as signal range divided by rest-region noise level.
+Porous_Elastomer_trial_02.csv,Porous-Elastomer,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+Porous_Elastomer_trial_02.csv,Porous-Elastomer,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+Porous_Elastomer_trial_02.csv,Porous-Elastomer,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+Porous_Elastomer_trial_02.csv,Porous-Elastomer,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+Porous_Elastomer_trial_02.csv,Porous-Elastomer,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+Porous_Elastomer_trial_02.csv,Porous-Elastomer,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+Porous_Elastomer_trial_02.csv,Porous-Elastomer,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+Porous_Elastomer_trial_02.csv,Porous-Elastomer,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+Porous_Elastomer_trial_02.csv,Porous-Elastomer,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+Porous_Elastomer_trial_02.csv,Porous-Elastomer,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+Porous_Elastomer_trial_02.csv,Porous-Elastomer,snr,ok,Calculated as signal range divided by rest-region noise level.
+Porous_Elastomer_trial_03.csv,Porous-Elastomer,sensitivity_overall,ok,Fitted baseline-corrected signal against full pressure range.
+Porous_Elastomer_trial_03.csv,Porous-Elastomer,linearity_r2,ok,Calculated R-squared from full-range linear regression.
+Porous_Elastomer_trial_03.csv,Porous-Elastomer,sensitivity_low_pressure,ok,Fitted signal response using pressure_kPa <= 20 kPa.
+Porous_Elastomer_trial_03.csv,Porous-Elastomer,noise_level,ok,Calculated from pressure_kPa <= 1 kPa rest-region data.
+Porous_Elastomer_trial_03.csv,Porous-Elastomer,drift,ok,Compared rest-region medians in the first and last 10% of trial time.
+Porous_Elastomer_trial_03.csv,Porous-Elastomer,event_detection,ok,Detected first major loading and unloading event from smoothed pressure.
+Porous_Elastomer_trial_03.csv,Porous-Elastomer,response_time_s,ok,Calculated 90% rise time during the first major loading event.
+Porous_Elastomer_trial_03.csv,Porous-Elastomer,recovery_time_s,ok,Calculated first-event recovery time to 10% above baseline.
+Porous_Elastomer_trial_03.csv,Porous-Elastomer,hysteresis,ok,Integrated absolute loading-unloading difference over shared pressure bins.
+Porous_Elastomer_trial_03.csv,Porous-Elastomer,repeatability_error,ok,Calculated coefficient of variation from 5 cycle peaks.
+Porous_Elastomer_trial_03.csv,Porous-Elastomer,snr,ok,Calculated as signal range divided by rest-region noise level.
